@@ -86,11 +86,15 @@ These need an answer from Javiera or a decision by the developer before the
 related spec can be approved.
 
 1. **Contact email.** She says she does not have one yet. Needed for the
-   footer and the optional contact form.
+   footer and the optional contact form. **Update 2026-11-22:** a mailbox on
+   `@marcandoando.cl` now exists (Zoho Mail, #106). Showing an address on the
+   site is a follow-up, once the owner confirms which one (spec 002,
+   criterion 15).
 2. **Domain name.** ~~Which one, and who registers it?~~ **Resolved
    2026-10-23:** Javiera registered `marcandoando.cl` at NIC Chile, in her
-   name. Still open: where its DNS is hosted and which email provider to use
-   (see ADR-0001, action item 7).
+   name. ~~Still open: where its DNS is hosted and which email provider to
+   use.~~ **Resolved 2026-11-22:** DNS is hosted on Vercel and email is Zoho
+   Mail (see ADR-0001, action item 7, and #106).
 3. **WhatsApp link.** The requirements give `wa.me/56982661835`; Instagram
    uses a `w.app/VMJF8o` short link. Confirm which is the canonical one.
 4. **Price example.** "Botella metálica, 600 mil" is probably a typo
@@ -98,6 +102,10 @@ related spec can be approved.
 5. **Cart.** She wants it "only if it is not complex". ~~Decide whether it is in
    the first release.~~ **Decided by the owner 2026-10-23:** not in v1; catalog
    plus WhatsApp quotes only, cart revisited after launch (spec 000).
+   **Revisited by the owner 2026-11-16 (issue #171):** a first version of the cart
+   that ends in WhatsApp, with no online payment; a total when every item has a
+   price, otherwise an estimate labelled as not the total; no image uploads; no cart
+   on the company pages; quantity discounts handled in WhatsApp. See spec 006.
 6. **"Ofertas" menu item.** The menu lists offers, but nothing else describes
    an offers section. **Working answer 2026-10-23 (owner):** a product flag
    with old and new price, shown in a filtered view (spec 000). Still needs
@@ -272,6 +280,22 @@ post. The details, links and costs are in issue #162.
 3. Do people write to her by DM after following, or comment on posts?
 4. Which of the allowed options does she want, if any (the owner records the choice in
    issue #162)?
+
+## Feedback from Javiera: a "Casual" collection, and "Escolar" (2026-11-19)
+
+Javiera sent this to the owner, who relayed it. Her words, verbatim:
+
+> "Necesito crear otra seccion que se llame casual, tal como especial navidad y especial escolar, pero que diga casual, es para ropa casual para usar en el dia a dia, adicionalmente camba el especial escolar solo por escolar"
+
+**Summary (English).** She needs another section called "Casual", like "Especial
+Navidad" and "Especial Escolar", for casual clothes to wear every day. She also wants
+"Especial Escolar" renamed to just "Escolar".
+
+Owner decisions on 2026-11-19 (issue #174): "Casual" is a collection tab like the other
+two, placed right after "Todos" (it is year-round): Todos, Casual, Especial Navidad,
+Escolar; "Escolar" replaces "Especial Escolar" everywhere the name is shown, and its
+address does not change; the Casual illustration is drawn as an SVG, option A of the
+mockups (a t-shirt, jeans and a cap). Specs 001 and 002 carry the change.
 
 ## Original text (Spanish, verbatim)
 
